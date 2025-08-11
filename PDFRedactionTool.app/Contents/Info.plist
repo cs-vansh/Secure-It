@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>PDFRedactionTool</string>
+	<key>CFBundleExecutable</key>
+	<string>PDFRedactionTool</string>
+	<key>CFBundleIconFile</key>
+	<string>generated-d12cc4aac53d0d548cef0855ca2d9adfe7eee0677d5884c56722fa156bbd0df0.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>PDFRedactionTool</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>PDFRedactionTool</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.0.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>
