@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Secure-It v3.0</string>
+	<key>CFBundleExecutable</key>
+	<string>Secure-It v3.0</string>
+	<key>CFBundleIconFile</key>
+	<string>generated-012f01ece569cb3313f0915b087f2821ced19741ca076586e125b87b512c787d.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>Secure-It v3.0</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Secure-It v3.0</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.0.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>
