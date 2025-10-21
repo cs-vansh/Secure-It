@@ -145,11 +145,3 @@ pyinstaller --windowed --onefile --name "Secure-It-v3" main.py
 - **Additional Security**: Digital signatures and watermarking support
 - **Performance Optimization**: Multi-threading for large file processing
 
-## License
-
-This project is developed for educational and professional use. Please ensure compliance with local laws and regulations regarding document redaction and encryption.
-
-## Support
-
-For issues, feature requests, or contributions, please refer to the project repository or contact the development team.
-
