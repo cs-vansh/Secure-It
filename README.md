@@ -2,6 +2,17 @@
 
 A comprehensive GUI application for PDF redaction and batch encryption using PyMuPDF and tkinter.
 
+## User Interface
+
+#### Redaction
+<img width="600" height="362" alt="Redaction" src="https://github.com/user-attachments/assets/4855f6e6-5eaf-4613-8f08-afb35c3112b2" />
+
+#### Batch Encryption
+<img width="600" height="362" alt="Screenshot 2025-12-04 at 18 20 18" src="https://github.com/user-attachments/assets/cfe5dffb-a014-4b6b-b09b-b8ca6679840e" />
+
+#### Settings
+<img width="600" height="362" alt="Screenshot 2025-12-04 at 18 19 48" src="https://github.com/user-attachments/assets/8175fa07-2bdb-4141-95b2-833954be7e97" />
+
 ## Features
 
 ### PDF Redaction
